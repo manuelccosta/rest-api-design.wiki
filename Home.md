@@ -1,7 +1,7 @@
 # About
 Welcome!
 
-This guide describes all design choices made for the creation of REST-like APIs at the National Bank of Belgium.
+This guide describes all design choices made for the creation of REST-like APIs by me.
 
 # Why
 Choices choices choices...
