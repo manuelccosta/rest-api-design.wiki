@@ -1,7 +1,6 @@
 # About
 Welcome!
 
-This is the REST API Design Guide of the [National Bank of Belgium](https://www.nbb.be).
 This guide describes all design choices made for the creation of REST-like APIs at the National Bank of Belgium.
 
 # Why
